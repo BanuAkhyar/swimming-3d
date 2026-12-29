@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaya Kupu-Kupu · SwimLab</title>
+  <link rel="stylesheet" href="static/css/swim.css">
+  <script type="importmap">
+    {"imports":{"three":"vendor/three/build/three.module.js","three/addons/":"vendor/three/examples/jsm/"}}
+  </script>
+</head>
+<body>
+<header class="nav"><div class="nav-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">≋</span> Swim<span>Lab</span></a>
+  <a class="nav-link" href="index.html#gaya">Gaya Renang</a>
+</div></header>
+<main>
+<section class="wrap viewer-page">
+  <a class="back" href="index.html#gaya">← Semua gaya renang</a>
+  <div class="viewer-heading"><div><div class="eyebrow"><span></span>Butterfly</div><h1>Gaya Kupu-Kupu</h1><p>Ayunan kedua lengan serempak dengan gerakan kaki lumba-lumba.</p></div>
+    <label>Ganti gaya<select onchange="location.href=this.value"><option value="bebas.html" >Gaya Bebas</option><option value="dada.html" >Gaya Dada</option><option value="punggung.html" >Gaya Punggung</option><option value="kupu-kupu.html" selected>Gaya Kupu-Kupu</option></select></label></div>
+  <div class="workspace">
+    <div class="visual viewer" data-stroke="kupu-kupu">
+      <div class="visual-header"><span class="live-dot"></span> Model 3D interaktif <span class="chip">360°</span></div>
+      <div class="scene-host"></div>
+      <div class="scene-message">Memuat model 3D…</div>
+      <div class="legend">Klik kepala, lengan, badan, atau kaki.</div>
+      <div class="toolbar">
+        <button type="button" data-action="play">▶ Putar animasi</button>
+        <button type="button" data-action="zoom-in" aria-label="Perbesar">＋</button>
+        <button type="button" data-action="zoom-out" aria-label="Perkecil">−</button>
+        <button type="button" data-action="reset">↺ Reset</button>
+      </div>
+      <div class="visual-caption"><span>Drag untuk memutar</span><span>Scroll untuk zoom</span></div>
+    </div>
+    <aside class="tutorial">
+      <span class="eyebrow"><span></span> PANDUAN TEKNIK</span>
+      <h2>Pilih bagian tubuh</h2>
+      <div class="part-grid" role="group" aria-label="Bagian tubuh">
+        <button data-part="head" aria-pressed="false">Kepala</button><button data-part="arms" aria-pressed="false">Lengan</button>
+        <button data-part="body" aria-pressed="false">Badan</button><button data-part="legs" aria-pressed="false">Kaki</button>
+      </div>
+      <div class="instruction" aria-live="polite"><span id="part-label">INTERAKSI MODEL</span><h3 id="part-title">Amati pergerakan tubuh</h3><p id="part-text">Klik bagian tubuh langsung pada model atau gunakan tombol di atas. Kamera akan mendekat dan panduan teknik akan muncul di sini.</p></div>
+      <div class="note">Animasi merupakan ilustrasi sederhana untuk membantu memahami gerakan, bukan pengganti latihan bersama instruktur.</div>
+    </aside>
+  </div>
+</section>
+<script id="lesson-data" type="application/json">{"arms": ["Gerakan Lengan", "Tarik air dengan kedua lengan bersama-sama, lalu ayunkan keduanya melewati permukaan kembali ke depan."], "body": ["Posisi Tubuh", "Lakukan undulasi lembut yang mengalir dari dada menuju pinggul, tanpa menekuk pinggang secara berlebihan."], "head": ["Kepala \u0026 Pernapasan", "Ambil napas ketika tarikan lengan membantu kepala naik ke permukaan. Kembalikan wajah ke air sebelum lengan masuk kembali."], "legs": ["Gerakan Kaki", "Rapatkan kedua kaki dan lakukan tendangan lumba-lumba bersamaan dari pinggul dengan pergelangan kaki rileks."]}</script>
+</main>
+<footer class="footer">SwimLab · Media pembelajaran renang interaktif</footer>
+<script type="module" src="static/js/swim.js"></script>
+</body></html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SwimLab — Belajar Renang Interaktif</title>
+  <link rel="stylesheet" href="static/css/swim.css">
+  <script type="importmap">
+    {"imports":{"three":"vendor/three/build/three.module.js","three/addons/":"vendor/three/examples/jsm/"}}
+  </script>
+</head>
+<body>
+<header class="nav"><div class="nav-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">≋</span> Swim<span>Lab</span></a>
+  <a class="nav-link" href="index.html#gaya">Gaya Renang</a>
+</div></header>
+<main>
+<section class="hero wrap">
+  <div class="hero-copy">
+    <div class="eyebrow"><span></span> PEMBELAJARAN RENANG 3D</div>
+    <h1>Kenali setiap<br>gerakan <em>renang.</em></h1>
+    <p>Eksplorasi teknik renang dari setiap sudut. Pilih gaya, putar model 3D, dan pelajari bagaimana setiap bagian tubuh bergerak.</p>
+    <a class="primary" href="#gaya">Mulai belajar <span>↘</span></a>
+  </div>
+  <div class="preview visual" data-stroke="bebas" data-preview="true">
+    <div class="visual-header"><span class="live-dot"></span> Model interaktif <span class="chip">3D</span></div>
+    <div class="scene-host"></div>
+    <div class="scene-message">Memuat model 3D…</div>
+    <div class="visual-caption"><span>GAYA BEBAS</span><span>Geser untuk memutar ↔</span></div>
+  </div>
+</section>
+<section id="gaya" class="wrap lessons">
+  <div class="section-title"><div><h2>Pilih gaya renang</h2><p>Mulai dari gaya yang ingin kamu pelajari.</p></div></div>
+  <div class="stroke-grid">
+    
+    <a class="stroke-card bebas" href="bebas.html">
+      <div class="stroke-symbol" aria-hidden="true">↗</div>
+      <span class="english">Freestyle</span>
+      <h3>Gaya Bebas</h3>
+      <p>Gerakan lengan bergantian dengan tendangan kaki naik-turun.</p>
+      <span class="card-action">Eksplorasi 3D <b>→</b></span>
+    </a>
+    
+    <a class="stroke-card dada" href="dada.html">
+      <div class="stroke-symbol" aria-hidden="true">↔</div>
+      <span class="english">Breaststroke</span>
+      <h3>Gaya Dada</h3>
+      <p>Tarikan lengan dan tendangan katak yang dilakukan secara simetris.</p>
+      <span class="card-action">Eksplorasi 3D <b>→</b></span>
+    </a>
+    
+    <a class="stroke-card punggung" href="punggung.html">
+      <div class="stroke-symbol" aria-hidden="true">↶</div>
+      <span class="english">Backstroke</span>
+      <h3>Gaya Punggung</h3>
+      <p>Berenang telentang dengan lengan bergantian dan tendangan teratur.</p>
+      <span class="card-action">Eksplorasi 3D <b>→</b></span>
+    </a>
+    
+    <a class="stroke-card kupu-kupu" href="kupu-kupu.html">
+      <div class="stroke-symbol" aria-hidden="true">≈</div>
+      <span class="english">Butterfly</span>
+      <h3>Gaya Kupu-Kupu</h3>
+      <p>Ayunan kedua lengan serempak dengan gerakan kaki lumba-lumba.</p>
+      <span class="card-action">Eksplorasi 3D <b>→</b></span>
+    </a>
+    
+  </div>
+</section>
+</main>
+<footer class="footer">SwimLab · Media pembelajaran renang interaktif</footer>
+<script type="module" src="static/js/swim.js"></script>
+</body></html>
